@@ -1,0 +1,23 @@
+name: Páginas dos artigos
+on:
+  push:
+    branches: [main]
+    paths: ["artigos.json", "artigos.html", "ferramentas/gerar_artigos.py"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 ferramentas/gerar_artigos.py
+      - name: Salvar páginas e sitemap
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A *.html sitemap.xml
+          git diff --cached --quiet || (git commit -m "Gera páginas dos artigos e sitemap" && git push)
