@@ -302,7 +302,7 @@
     if ((!home && !pg) || !window.fetch) return;
     var el = function (t, c, x) { var e = document.createElement(t); if (c) e.className = c; if (x) e.textContent = x; return e; };
     var card = function (a) {
-      var c = el('a', 'art-c'); c.href = 'artigos?a=' + encodeURIComponent(a.slug);
+      var c = el('a', 'art-c'); c.href = encodeURIComponent(a.slug);
       c.appendChild(el('small', '', a.area || 'Artigo')); c.appendChild(el('b', '', a.titulo)); c.appendChild(el('span', '', a.resumo || ''));
       return c;
     };
