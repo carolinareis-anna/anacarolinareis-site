@@ -17,6 +17,8 @@ import os
 import re
 from datetime import date
 
+from topo import topo
+
 SITE = "https://anacarolinareis.adv.br"
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MARCA = "<!-- gerado por ferramentas/gerar_artigos.py -->"
@@ -155,10 +157,10 @@ def corpo(a, outros):
         rel = ('<section class="sec sec-alt"><div class="wrap"><div class="sec-h"><span class="eyebrow">Leia também</span>'
                f'<h2>Outros artigos.</h2></div><div class="art-g">{cards}</div></div></section>')
     return (
-        '<main id="conteudo"><section class="t-hero"><div class="wrap">'
-        f'<nav class="crumbs" aria-label="Você está em"><a href="./">Início</a> / <a href="artigos">Artigos</a> / {esc(a["titulo"])}</nav>'
-        f'<h1>{esc(a["titulo"])}</h1><p class="lead">{esc(a.get("resumo"))}</p></div></section>'
-        '<section class="sec" style="padding-top:24px"><div class="wrap"><article class="art-body">'
+        '<main id="conteudo">'
+        + topo([("Início", "./"), ("Artigos", "artigos"), (a.get("area") or "Artigo", None)],
+               esc(a["titulo"]), texto=esc(a.get("resumo")), classe="tp-art")
+        +         '<section class="sec" style="padding-top:24px"><div class="wrap"><article class="art-body">'
         f'<p class="art-meta">{meta}</p>{ps}{mais}{fonte}'
         '<p class="art-meta">Conteúdo informativo, que não substitui a análise de cada caso.</p>'
         f'{autora}{links}</article></div></section>{rel}</main>'
