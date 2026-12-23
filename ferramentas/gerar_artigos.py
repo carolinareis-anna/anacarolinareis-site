@@ -4,7 +4,8 @@
 páginas de área e o sitemap.xml. Tudo em HTML pronto, para o Google encontrar os links.
 
 Campos de cada artigo: slug, titulo, area, data (AAAA-MM-DD), resumo, corpo (lista de
-parágrafos; o que começa com "## " vira subtítulo), fonte, post (Instagram), video (Short)
+parágrafos; o que começa com "## " vira subtítulo), fonte, post (Instagram), video (Short),
+pagina (opcional: página fixa do tema, da lista PAGINAS_NOMES)
 e atualizado (AAAA-MM-DD, opcional, quando o texto for revisto).
 
 Uso, na raiz do repositório:  python3 ferramentas/gerar_artigos.py
@@ -53,7 +54,14 @@ TEMAS = {
     "produto-com-defeito": ["Consumidor"],
     "pensao-alimenticia-aruja": ["Família"],
     "guarda-e-convivencia": ["Família"],
-    "divorcio-e-inventario-aruja": ["Família"],
+    "batida-de-carro-quem-paga": [],
+}
+# Páginas que o campo opcional "pagina" do artigo pode indicar, no lugar da página da área.
+PAGINAS_NOMES = {
+    "batida-de-carro-quem-paga": "Batida de carro: quem paga",
+    "divorcio-e-inventario-aruja": "Divórcio e inventário em Arujá",
+    "guarda-e-convivencia": "Guarda e convivência em Arujá",
+    "produto-com-defeito": "Produto com defeito",
 }
 RESERVADOS = {p for p, _ in PAGINAS} | {"index", "404", "area-do-cliente", "painel"}
 
@@ -136,6 +144,8 @@ def corpo(a, outros):
                   "Ver o vídeo no YouTube</a>")
     links = f'<p class="art-links">{links.strip()}</p>' if links else ""
     area = AREAS.get(a.get("area"))
+    if a.get("pagina") in PAGINAS_NOMES:
+        area = (a["pagina"], PAGINAS_NOMES[a["pagina"]])
     mais = f'<p>Mais sobre o tema: <a href="{area[0]}">{esc(area[1])}</a>.</p>' if area else ""
     autora = ('<p class="art-autora"><b>Ana Carolina Reis</b> · Advogada · OAB/SP 487.883 · Arujá/SP. '
               '<a href="./#sobre">Sobre a advogada</a> · <a href="./#contato">Contato</a></p>')
@@ -208,7 +218,7 @@ def main():
                                  '<div class="art-g">' + "".join(cartao(a) for a in gerados) + "</div>"))
     gravar("index.html", entre(ler("index.html"), "artigos-recentes", "".join(cartao(a) for a in gerados[:3])))
     for pg, areas in TEMAS.items():
-        do_tema = [a for a in gerados if a.get("area") in areas]
+        do_tema = [a for a in gerados if a.get("area") in areas or a.get("pagina") == pg]
         bloco = ""
         if do_tema:
             bloco = ('<section class="sec sec-alt"><div class="wrap"><div class="sec-h"><span class="eyebrow">Artigos</span>'
