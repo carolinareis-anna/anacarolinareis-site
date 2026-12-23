@@ -1,5 +1,310 @@
 [
  {
+  "slug": "escala-5x2-em-vigor-empresa-precisa-de-acordo-coletivo",
+  "titulo": "Escala 5x2 em vigor: a empresa precisa de acordo coletivo?",
+  "area": "Trabalhista",
+  "data": "2026-12-23",
+  "resumo": "Desde 16/12/2026, a jornada é de até 42 horas com duas folgas por semana. Veja o que o STF decidiu e o que a empresa deve revisar.",
+  "corpo": [
+   "Desde 16 de dezembro de 2026, a jornada máxima é de 42 horas por semana, com dois dias de repouso e sem redução de salário (Emenda Constitucional 141/2026, arts. 1º, 2º e 6º). Um ano depois, em dezembro de 2027, o limite passa a 40 horas semanais.",
+   "## Como distribuir as 42 horas",
+   "Pela decisão do STF, até 15 de dezembro de 2027 as 42 horas podem ser feitas em cinco dias de até 8h24, mesmo sem acordo coletivo. Os 24 minutos além da oitava hora não geram hora extra de forma automática.",
+   "O que passar de 8h24 no dia continua sendo hora extra, com adicional de pelo menos 50% (CLT, art. 59, § 1º).",
+   "## E a convenção coletiva da categoria?",
+   "As regras compatíveis das convenções e dos acordos coletivos continuam valendo. As incompatíveis com a emenda perderam efeito em 16 de dezembro (EC 141/2026, art. 3º). Empresas e sindicatos têm 90 dias, contados dessa data, para renegociar as contrapartidas.",
+   "## Atenção",
+   "A decisão do STF foi tomada por maioria, 7 a 3. Para um dos ministros, a jornada de 8h24 dependeria de acordo coletivo. Na data deste texto, o acórdão ainda não tinha sido publicado, e as regras podem ser detalhadas ou ajustadas.",
+   "## O que a empresa deve revisar primeiro",
+   "As escalas de quem trabalhava seis dias; a convenção coletiva da categoria; o controle de ponto; e os contratos, para confirmar que não houve redução de salário nem de piso. Guarde as escalas novas, os registros de ponto e os acordos assinados."
+  ],
+  "fonte": "Emenda Constitucional 141/2026, arts. 1º, 2º, 3º e 6º; CLT, art. 59, § 1º; STF, ADIs 8041 e 8042 (medida cautelar de 12/11/2026) e julgamento do Plenário de 14 e 15/12/2026, conforme notícia oficial do STF.",
+  "post": ""
+ },
+ {
+  "slug": "recebi-uma-execucao-fiscal-da-prefeitura",
+  "titulo": "Recebi uma execução fiscal da prefeitura. E agora?",
+  "area": "Tributário",
+  "data": "2026-12-23",
+  "resumo": "Execução fiscal de IPTU, ISS ou taxa: prazos de 5 e 30 dias, garantia, embargos, exceção de pré-executividade e o que separar primeiro.",
+  "corpo": [
+   "A execução fiscal é a cobrança judicial de tributo inscrito em dívida ativa, como IPTU, ISS ou taxas. Ela vem acompanhada da Certidão de Dívida Ativa (CDA), o documento que indica o tributo, o período e o valor cobrado.",
+   "## O prazo de 5 dias",
+   "Citada, a empresa tem 5 dias para pagar ou garantir a dívida. A garantia pode ser depósito em dinheiro, fiança bancária, seguro garantia ou a indicação de bens à penhora (Lei 6.830/1980, arts. 8º e 9º).",
+   "## Embargos: 30 dias, com a dívida garantida",
+   "Com a dívida garantida, o prazo para os embargos à execução é de 30 dias, contados do depósito, da juntada da fiança ou do seguro garantia, ou da intimação da penhora. Sem garantia, os embargos não são admitidos (Lei 6.830/1980, art. 16).",
+   "## Defesa sem garantia: a exceção de pré-executividade",
+   "Sem garantia, há a exceção de pré-executividade, admitida para o que o juiz pode conhecer sem prova nova, como a cobrança de quem não é o devedor ou a dívida prescrita (Súmula 393 do STJ). A cobrança do tributo prescreve em 5 anos, e o despacho que ordena a citação interrompe a contagem (CTN, art. 174, caput e § 1º, I). A exceção não serve para o que precisa de perícia ou testemunha.",
+   "## O que a Justiça decidiu",
+   "Em setembro de 2025, o TJSP acolheu a exceção de quem era cobrado por IPTU de um imóvel que já tinha vendido, com a venda registrada na matrícula, e extinguiu a cobrança contra essa parte.",
+   "Atenção: em julho de 2025, em outro caso de município do Alto Tietê, o mesmo tribunal rejeitou a exceção porque a venda não estava registrada no cartório de imóveis, e quem vendeu continuou respondendo pelo IPTU.",
+   "## O que fazer primeiro",
+   "Ignorar a citação pode levar ao bloqueio de dinheiro em conta, sem aviso prévio (CPC, art. 854). Por isso: anote a data da citação; peça a cópia da CDA e confira tributo, ano e imóvel; separe escritura ou contrato de venda, comprovantes de pagamento e acordos com a prefeitura; e decida, dentro dos 5 dias, se paga, garante ou discute a cobrança."
+  ],
+  "fonte": "Lei 6.830/1980, arts. 8º, 9º e 16; CTN, art. 174, caput e § 1º, I; CPC, art. 854; Súmula 393 do STJ; TJSP, AI 2194882-54.2025.8.26.0000; TJSP, AI 2168796-46.2025.8.26.0000.",
+  "post": "https://www.instagram.com/p/Dg-SEubDVCZ/"
+ },
+ {
+  "slug": "inquilino-do-galpao-parou-de-pagar-despejo",
+  "titulo": "Inquilino do galpão parou de pagar o aluguel: o que o proprietário pode fazer?",
+  "area": "Imobiliário",
+  "data": "2026-12-23",
+  "resumo": "Despejo por falta de pagamento em imóvel comercial: quando cabe liminar em 15 dias, o que muda se há fiador e o que separar antes da ação.",
+  "corpo": [
+   "A falta de pagamento do aluguel permite a ação de despejo, e a cobrança dos valores atrasados pode ir no mesmo processo (Lei 8.245/1991, arts. 9º, III, e 62, I).",
+   "## A primeira pergunta: o contrato tem garantia?",
+   "Se o contrato não tem nenhuma garantia, como fiador, caução ou seguro-fiança, o proprietário pode pedir liminar para a desocupação em 15 dias. Para isso, deposita uma caução de três aluguéis (art. 59, § 1º, IX).",
+   "Em agosto de 2025, o TJSP concedeu o despejo liminar de um imóvel comercial nessa situação: o contrato não tinha garantia, e a caução já estava depositada.",
+   "Atenção: com fiador, essa liminar não cabe. Em fevereiro de 2026, o TJSP negou o pedido de um proprietário porque a fiança continuava valendo, embora a fiadora tivesse vendido o próprio imóvel.",
+   "## O inquilino pode pagar e ficar",
+   "O inquilino pode evitar o despejo se pagar tudo em 15 dias, com juros e custas. Essa possibilidade não vale para quem já a usou nos 24 meses anteriores (art. 62, II e parágrafo único).",
+   "## Se o proprietário ganhar a ação",
+   "Decretado o despejo por falta de pagamento, o prazo para a desocupação voluntária é de 15 dias (art. 63, § 1º, b).",
+   "## O que separar antes de entrar com a ação",
+   "Contrato, aditivos e documentos da garantia; boletos vencidos e recibos; mensagens e notificações enviadas ao inquilino."
+  ],
+  "fonte": "Lei 8.245/1991, arts. 9º, III; 59, § 1º, IX, e § 3º; 62; e 63, § 1º, b; TJSP, AI 2271713-46.2025.8.26.0000; TJSP, AI 2200988-32.2025.8.26.0000.",
+  "post": "https://www.instagram.com/reel/DgGXjkMmUQ2/",
+  "video": "https://youtube.com/shorts/GxlF1RobTAg"
+ },
+ {
+  "slug": "comprei-o-ponto-comercial-as-dividas-vem-junto",
+  "titulo": "Comprei o ponto comercial. As dívidas do antigo dono vêm junto?",
+  "area": "Empresarial",
+  "data": "2026-12-23",
+  "resumo": "Na compra de um ponto comercial, o comprador responde pelas dívidas contabilizadas. Veja as regras, duas decisões do TJSP e o que pedir antes.",
+  "corpo": [
+   "Na lei, \"comprar o ponto\" costuma ser comprar o estabelecimento: equipamentos, estoque, clientela e nome, o conjunto de bens organizado para a empresa, que não se confunde com o local onde ela funciona (Código Civil, art. 1.142, caput e § 1º). Esse negócio se chama trespasse.",
+   "## A regra geral das dívidas",
+   "Quem compra responde pelas dívidas anteriores à compra que estavam regularmente contabilizadas. O vendedor continua responsável junto com o comprador por 1 ano, contado da publicação da venda para as dívidas já vencidas e do vencimento para as demais (art. 1.146).",
+   "Para valer perante terceiros, a venda precisa ser averbada na Junta Comercial e publicada na imprensa oficial (art. 1.144). Se o vendedor não ficar com bens suficientes para pagar o que deve, a venda depende do pagamento dos credores ou do consentimento deles, expresso ou tácito, em 30 dias da notificação (art. 1.145).",
+   "## Impostos e dívidas trabalhistas têm regras próprias",
+   "Quem compra o estabelecimento e continua a atividade responde pelos tributos devidos até a compra (CTN, art. 133). Na esfera trabalhista, a troca de dono não afeta os contratos dos empregados, e o sucessor responde pelas obrigações, inclusive as anteriores à compra (CLT, arts. 10, 448 e 448-A).",
+   "## O que a Justiça decidiu",
+   "Em janeiro de 2025, o TJSP negou o pedido de um credor da antiga dona de uma clínica de estética, que queria incluir a compradora na cobrança: não havia prova de que a dívida estava regularmente contabilizada, e o contrato excluía os débitos anteriores.",
+   "Atenção: em abril de 2026, o mesmo tribunal reconheceu o trespasse quando uma empresa assumiu a filial de outra com a mesma marca, endereço, ramo e clientela, embora o contrato se chamasse \"licença de marca\", e incluiu a sucessora na cobrança. O nome do contrato não muda o que aconteceu.",
+   "## Antes de assinar",
+   "Peça certidões (federais, estaduais, municipais, trabalhistas, de protestos e de ações), o balanço e a lista de dívidas; escreva no contrato quem paga o quê; retenha parte do preço; averbe e publique a venda; e guarde todos os documentos."
+  ],
+  "fonte": "Código Civil, arts. 1.142, 1.144, 1.145 e 1.146; CTN, art. 133; CLT, arts. 10, 448 e 448-A; TJSP, AI 2173555-87.2024.8.26.0000; TJSP, AI 2401905-67.2025.8.26.0000.",
+  "post": "https://www.instagram.com/p/DhIcGRJgcKX/"
+ },
+ {
+  "slug": "recesso-forense-os-prazos-param-no-fim-do-ano",
+  "titulo": "Recesso forense: os prazos param no fim do ano?",
+  "area": "Cível",
+  "data": "2026-12-23",
+  "resumo": "De 20 de dezembro a 20 de janeiro, os prazos dos processos ficam suspensos. Veja o que para, o que continua e o que o STJ decidiu.",
+  "corpo": [
+   "Sim. De 20 de dezembro a 20 de janeiro, inclusive, os prazos dos processos ficam suspensos, e não há audiências nem sessões de julgamento (CPC, art. 220, caput e § 2º). A mesma regra vale na Justiça do Trabalho (CLT, art. 775-A).",
+   "## O que a Justiça decidiu",
+   "Em junho de 2025, o STJ anulou um julgamento virtual feito durante esse período, por desrespeitar a suspensão dos prazos. A apelação precisou ser julgada de novo, fora do recesso (REsp 2.125.599).",
+   "## O que não para",
+   "Pedidos urgentes podem ser feitos e decididos durante o recesso (CPC, art. 214, II).",
+   "Prazos que não são do processo também continuam correndo: vencimento de boletos, aluguel e contas, e o prazo para reclamar de defeito de produto.",
+   "## Nos tribunais superiores",
+   "A suspensão pode ir além de 20 de janeiro, conforme o ato de cada tribunal. Vale conferir a data no site do tribunal em que o processo está."
+  ],
+  "fonte": "CPC, arts. 214, II, e 220; CLT, art. 775-A; STJ, REsp 2.125.599/SP.",
+  "post": "https://www.instagram.com/p/DhDJWNNjaCG/"
+ },
+ {
+  "slug": "voo-atrasado-ou-cancelado-a-companhia-paga",
+  "titulo": "Voo atrasado ou cancelado: quando a companhia aérea paga?",
+  "area": "Consumidor",
+  "data": "2026-12-23",
+  "resumo": "Atraso por manutenção é risco da companhia; mau tempo é força maior. Veja a assistência devida e o que TJSP e STJ decidiram em 2026.",
+  "corpo": [
+   "Depende do motivo do atraso e do que a companhia fez pelo passageiro. Falha da própria companhia, como manutenção, tripulação ou overbooking, é risco dela (CDC, art. 14).",
+   "Mau tempo, aeroporto fechado ou ordem da autoridade contam como força maior (Código Brasileiro de Aeronáutica, art. 256, § 3º).",
+   "## A assistência é devida nos dois casos",
+   "Mesmo na força maior, a companhia continua obrigada a dar assistência e a oferecer reembolso, outro voo ou outro meio de transporte (art. 256, § 4º).",
+   "## O que a Justiça decidiu",
+   "Em setembro de 2026, o TJSP condenou uma companhia a pagar R$ 5 mil a um passageiro cujo voo nacional atrasou 4h25 por manutenção não programada, sem prova de que ele recebeu assistência.",
+   "Atenção: o dano moral não é automático. Em maio de 2026, o STJ negou a indenização em um caso de chegada 24 horas depois, porque não houve prova do prejuízo (Código Brasileiro de Aeronáutica, art. 251-A).",
+   "## O que o STF ainda vai decidir",
+   "No Tema 1.417, o STF vai definir se o Código Brasileiro de Aeronáutica prevalece sobre o Código de Defesa do Consumidor. Os processos sobre atraso por caso fortuito ou força maior estão suspensos. Os que tratam de falha da própria companhia seguem.",
+   "## O que guardar",
+   "Cartão de embarque, recibos de alimentação, transporte e hospedagem, mensagens da companhia e o motivo informado para o atraso. Isso vale para quem viaja pelo Aeroporto de Guarulhos ou por qualquer outro."
+  ],
+  "fonte": "CDC, art. 14; Código Brasileiro de Aeronáutica (Lei 7.565/1986), arts. 251-A e 256, §§ 3º e 4º; TJSP, Ap. 1011963-07.2025.8.26.0068; STJ, AREsp 3.079.208/RS; STF, Tema 1.417 (ARE 1.560.244).",
+  "post": "https://www.instagram.com/reel/DhS61X4mRJu/",
+  "video": "https://youtube.com/shorts/J8L9fxTiKhM"
+ },
+ {
+  "slug": "sair-do-aluguel-antes-do-prazo-multa-proporcional",
+  "titulo": "Sair do aluguel antes do prazo: a multa é cobrada inteira?",
+  "area": "Imobiliário",
+  "data": "2026-12-23",
+  "resumo": "A multa do aluguel é proporcional ao tempo que falta. Veja o cálculo, quando ela não é devida e o que TJSP e STJ decidiram em 2025.",
+  "corpo": [
+   "Em regra, não. O inquilino pode devolver o imóvel antes do prazo pagando a multa combinada só na proporção do tempo que falta (Lei 8.245/1991, art. 4º).",
+   "## Como calcular",
+   "Exemplo: contrato de 30 meses, com multa de 3 aluguéis. O inquilino sai no 10º mês, e faltam 20. A multa proporcional é de 2 aluguéis (3 × 20 ÷ 30).",
+   "## Quando a multa não é devida",
+   "Quem é transferido pelo empregador para trabalhar em outra cidade fica dispensado da multa, desde que avise o dono do imóvel por escrito com pelo menos 30 dias de antecedência (art. 4º, parágrafo único).",
+   "No contrato que já venceu e seguiu sem prazo, basta o aviso escrito de 30 dias. Sem o aviso, o dono pode cobrar um mês de aluguel e encargos (art. 6º).",
+   "## O que a Justiça decidiu",
+   "Em novembro de 2025, o TJSP afastou a multa de uma inquilina que saiu no terceiro mês por infiltração e umidade. O dono não provou o conserto, e o imóvel não servia ao uso.",
+   "Atenção: em dezembro de 2025, em um caso de locação comercial, o STJ manteve a multa proporcional. A devolução antecipada é direito do inquilino, mas aluguel atrasado e danos são cobrados à parte.",
+   "## O que fazer na saída",
+   "Envie o aviso por escrito e guarde o comprovante; faça a vistoria de saída com fotos; entregue as chaves com recibo; e peça a caução de volta, com o rendimento da poupança (arts. 23, III, e 38, § 2º)."
+  ],
+  "fonte": "Lei 8.245/1991, arts. 4º, 6º, 9º, II, 22, I e IV, 23, III, e 38, § 2º; Código Civil, art. 413; TJSP, Ap. 1009376-14.2022.8.26.0554; STJ, AREsp 2.960.839/SP.",
+  "post": ""
+ },
+ {
+  "slug": "conta-da-empresa-bloqueada-40-salarios-minimos",
+  "titulo": "Conta da empresa bloqueada: até 40 salários mínimos é impenhorável?",
+  "area": "Empresarial",
+  "data": "2026-12-23",
+  "resumo": "A proteção de 40 salários mínimos vale, em regra, para pessoas físicas. Veja o que o STJ decidiu em 2026 e o prazo de 5 dias para provar.",
+  "corpo": [
+   "O Código de Processo Civil protege até 40 salários mínimos guardados em poupança (CPC, art. 833, X), mas não diz se a regra vale para empresas.",
+   "## Como o STJ decide hoje",
+   "O STJ aplica essa proteção, em regra, às pessoas físicas. A empresa precisa provar que o dinheiro é indispensável para a atividade. A exceção pode ser admitida, sobretudo para empresário individual e pequena empresa, com prova concreta.",
+   "Em fevereiro de 2026, o STJ manteve o bloqueio na conta de uma construtora que não fez essa prova.",
+   "Atenção: a questão está em aberto. A Corte Especial do STJ vai decidir, no Tema 1.484, se a proteção alcança pessoas jurídicas. Na data deste texto, não havia julgamento marcado.",
+   "## A conta foi bloqueada: 5 dias para provar",
+   "O prazo para demonstrar que o valor é impenhorável ou que o bloqueio é excessivo é de 5 dias (CPC, art. 854, § 3º).",
+   "Servem como prova a folha de pagamento, os boletos de fornecedores e os extratos que mostrem o uso do dinheiro. Manter separado o caixa de salários e impostos facilita essa demonstração."
+  ],
+  "fonte": "CPC, arts. 833, X e § 2º, e 854, § 3º; STJ, AREsp 2.743.755/SP; STJ, Tema 1.484 (REsp 2.263.604).",
+  "post": ""
+ },
+ {
+  "slug": "empresa-fechou-devendo-bens-do-socio-respondem",
+  "titulo": "Empresa fechou devendo: os bens pessoais do sócio respondem?",
+  "area": "Empresarial",
+  "data": "2026-12-23",
+  "resumo": "Na sociedade limitada, fechar com dívidas não basta para alcançar os bens do sócio. Veja o Tema 1.210 do STJ e a exceção do consumidor.",
+  "corpo": [
+   "Na sociedade limitada, a responsabilidade de cada sócio fica, em regra, no valor das quotas, e os bens particulares só entram depois dos bens da empresa (Código Civil, arts. 1.052 e 1.024).",
+   "## Quando a Justiça alcança o sócio",
+   "É preciso provar abuso da personalidade jurídica: usar a empresa para lesar credores (desvio de finalidade) ou misturar o dinheiro da empresa com o do sócio (confusão patrimonial). É a regra do art. 50 do Código Civil.",
+   "Em maio de 2026, o STJ fixou, em tese repetitiva, que a simples falta de bens penhoráveis ou o encerramento irregular das atividades não bastam (Tema 1.210).",
+   "## Atenção: com consumidor, a regra é outra",
+   "O Código de Defesa do Consumidor permite alcançar os sócios sempre que a empresa for obstáculo ao ressarcimento (art. 28, § 5º). Em junho de 2026, o STJ manteve essa aplicação em um caso em que a empresa não tinha como pagar.",
+   "Impostos e dívidas trabalhistas também têm regras próprias.",
+   "## O que fazer",
+   "Mantenha a conta da empresa separada da pessoal; não pague despesas pessoais pela empresa; encerre a empresa com baixa; e guarde contrato social, balanços e extratos.",
+   "O sócio chamado ao processo tem 15 dias para se manifestar e pedir provas (CPC, art. 135)."
+  ],
+  "fonte": "Código Civil, arts. 50, 1.024 e 1.052; CPC, arts. 133 a 137; CDC, art. 28, § 5º; STJ, Tema 1.210 (REsp 1.873.187/SP); STJ, AgInt no AREsp 2.874.447/SP.",
+  "post": "https://www.instagram.com/reel/Dgqap3glVAD/",
+  "video": "https://youtube.com/shorts/oq1h6xAC7tM"
+ },
+ {
+  "slug": "acao-renovatoria-inquilino-quer-renovar-aluguel-comercial",
+  "titulo": "Inquilino quer renovar o aluguel comercial: o proprietário é obrigado?",
+  "area": "Imobiliário",
+  "data": "2026-12-23",
+  "resumo": "Ação renovatória: requisitos do inquilino, prazo de 1 ano a 6 meses antes do fim, casos em que o dono pode recusar e decisão do TJSP.",
+  "corpo": [
+   "O inquilino tem direito à renovação se cumprir três requisitos: contrato escrito e com prazo determinado; soma de 5 anos de contrato; e o mesmo ramo explorado há pelo menos 3 anos (Lei 8.245/1991, art. 51).",
+   "## O prazo da ação renovatória",
+   "A ação precisa ser proposta entre 1 ano e 6 meses antes do fim do contrato. Fora desse intervalo, o direito à renovação se perde (art. 51, § 5º).",
+   "## Quando o proprietário pode recusar",
+   "A lei prevê casos como obra exigida pelo Poder Público e uso próprio do imóvel (art. 52). O proprietário também pode discutir o valor e pedir aluguel provisório de até 80% do que pediu (art. 72).",
+   "Atenção: quem recusa alegando uso próprio e não dá esse destino ao imóvel em 3 meses pode ter de indenizar o inquilino (art. 52, § 3º).",
+   "## O que a Justiça decidiu",
+   "Em novembro de 2025, o TJSP manteve a renovação pedida por uma inquilina que estava no mesmo ramo havia mais de 10 anos. O aluguel, porém, ficou acima do que ela propôs, e o novo prazo foi limitado a 5 anos.",
+   "Se a renovação for negada, o despejo com prazo de 30 dias depende de pedido do proprietário na contestação (art. 74).",
+   "## O que o proprietário deve fazer primeiro",
+   "Anote a data do fim do contrato; reúna preços de aluguéis de imóveis parecidos na região; e guarde contrato, aditivos e recibos."
+  ],
+  "fonte": "Lei 8.245/1991, arts. 51, 52, 72 e 74; TJSP, Ap. 1007285-41.2024.8.26.0566.",
+  "post": "https://www.instagram.com/reel/Dg-MeqzlHEq/",
+  "video": "https://youtube.com/shorts/sSAt0y91gt0"
+ },
+ {
+  "slug": "recebi-uma-reclamacao-trabalhista-o-que-a-empresa-faz",
+  "titulo": "Recebi uma reclamação trabalhista: o que a empresa deve fazer primeiro?",
+  "area": "Trabalhista",
+  "data": "2026-12-23",
+  "resumo": "A notificação já traz a data da audiência, e faltar gera revelia. Veja quem pode ir como preposto, o que o TST decidiu e o que separar.",
+  "corpo": [
+   "A notificação da Justiça do Trabalho já traz a data da audiência (CLT, art. 841). Anote essa data antes de qualquer outra providência.",
+   "## O risco de faltar à audiência",
+   "A ausência da empresa gera revelia e confissão quanto aos fatos: o que o ex-empregado afirmou pode ser considerado verdadeiro (CLT, art. 844).",
+   "O empregador pode ir pessoalmente ou mandar um preposto que conheça os fatos. O preposto não precisa ser empregado da empresa (art. 843, §§ 1º e 3º).",
+   "## O que a Justiça decidiu",
+   "Em junho de 2026, o TST manteve a revelia de uma empresa que faltou à audiência inicial, e os documentos dela não foram considerados.",
+   "Pela Súmula 122 do TST, o atestado médico só afasta a revelia se declarar que o empregador ou o preposto não podia se locomover.",
+   "Atenção: desde a reforma trabalhista de 2017, se o advogado estiver presente, a contestação e os documentos são aceitos mesmo com a empresa ausente (art. 844, § 5º). No caso julgado pelo TST, a audiência era anterior a essa regra.",
+   "## O que separar",
+   "Contrato e ficha de registro; holerites, cartões de ponto e recibos; documentos da rescisão e comprovantes de depósito.",
+   "O ex-empregado pode cobrar os últimos 5 anos, em ação proposta até 2 anos depois do fim do contrato (CLT, art. 11)."
+  ],
+  "fonte": "CLT, arts. 11, 841, 843, §§ 1º e 3º, e 844, caput e § 5º; Súmula 122 do TST; TST, RRAg 0001101-66.2015.5.05.0007.",
+  "post": "https://www.instagram.com/reel/DgYZIeHj_34/"
+ },
+ {
+  "slug": "socio-quer-sair-da-empresa-retirada-e-haveres",
+  "titulo": "Sócio quer sair da empresa: como funciona a retirada?",
+  "area": "Empresarial",
+  "data": "2026-12-23",
+  "resumo": "Retirada de sócio da limitada: aviso de 60 dias, cálculo e pagamento dos haveres, dívidas por 2 anos e o que o TJSP decidiu em 2025.",
+  "corpo": [
+   "Na sociedade limitada por prazo indeterminado, o sócio pode sair sem dar motivo. Basta notificar os demais com 60 dias de antecedência. Se o contrato social tem prazo determinado, a saída depende de justa causa provada na Justiça (Código Civil, art. 1.029).",
+   "Recebida a notificação, os outros sócios têm 30 dias para decidir se preferem dissolver a sociedade (art. 1.029, parágrafo único).",
+   "## Quanto o sócio recebe",
+   "O valor, chamado de apuração de haveres, sai de um balanço levantado na data da saída, salvo regra diferente no contrato social (art. 1.031). Na retirada sem motivo, essa data é o 60º dia após a notificação (CPC, art. 605, II).",
+   "O pagamento é em dinheiro, em 90 dias da apuração, salvo acordo entre os sócios ou regra do contrato social (art. 1.031, § 2º).",
+   "## O que a Justiça decidiu",
+   "Em outubro de 2025, o TJSP aplicou essa contagem a uma sócia que notificou a saída sem assinar a alteração do contrato. A data da apuração foi o 60º dia após a notificação, e o cálculo seguiu o balanço previsto no contrato social.",
+   "## E as dívidas da empresa?",
+   "Quem sai responde pelas obrigações anteriores por 2 anos depois de averbada a saída (arts. 1.032 e 1.003, parágrafo único).",
+   "Atenção: saída não registrada na Junta Comercial não vale contra terceiros (TJSP, maio de 2025). Enquanto ela não é averbada, o sócio pode responder até por dívidas novas.",
+   "## O que fazer primeiro",
+   "Leia o contrato social, em especial prazo, cálculo e pagamento dos haveres; notifique por escrito, com comprovante de recebimento; registre a alteração na Junta Comercial; e guarde a notificação e os balanços."
+  ],
+  "fonte": "Código Civil, arts. 1.003, parágrafo único, 1.029, 1.031 e 1.032; CPC, art. 605, II; TJSP, Ap. 1001316-21.2023.8.26.0068; TJSP, AI 2078426-21.2025.8.26.0000.",
+  "post": ""
+ },
+ {
+  "slug": "loja-de-moveis-planejados-fechou-o-que-fazer",
+  "titulo": "Paguei os móveis planejados e a loja fechou: perdi o dinheiro?",
+  "area": "Consumidor",
+  "data": "2026-12-23",
+  "resumo": "Loja fechou sem entregar os móveis? O CDC permite pedir o dinheiro de volta e, em certos casos, alcançar os sócios. Veja duas decisões.",
+  "corpo": [
+   "O consumidor continua com direitos contra a loja. O desafio é haver patrimônio para pagar.",
+   "## O que a lei deixa escolher",
+   "Quem pagou e não recebeu pode exigir a entrega, aceitar produto equivalente ou desfazer o contrato, com a devolução do valor corrigido, mais perdas e danos (CDC, art. 35).",
+   "## E se a empresa fechou?",
+   "Quando a empresa é obstáculo para o consumidor receber, o juiz pode alcançar os bens dos sócios (CDC, art. 28, § 5º). Em falência ou recuperação judicial, o crédito é cobrado no processo da empresa.",
+   "## O que a Justiça decidiu",
+   "Em julho de 2026, o TJSP julgou um caso de móveis planejados pagos e não entregues por uma loja que encerrou as atividades sem patrimônio. O contrato foi desfeito, o dinheiro devolvido, e os sócios responderam com seus bens.",
+   "Atenção: em novembro de 2026, um juiz de São Paulo (1ª instância) também desfez o contrato e determinou a devolução. Como a empresa estava em recuperação judicial, o valor ficou reservado no processo da recuperação (Lei 11.101/2005, art. 6º, § 3º).",
+   "## O que fazer",
+   "Reúna contrato, comprovantes de pagamento e conversas; notifique a loja por escrito, com prazo; registre reclamação no Procon ou no consumidor.gov.br; e acompanhe se a empresa pediu recuperação judicial ou falência.",
+   "## Antes de contratar",
+   "Exija contrato com CNPJ e prazo de entrega por escrito, e prefira o pagamento ligado às etapas da obra."
+  ],
+  "fonte": "CDC, arts. 28, caput e § 5º, e 35; Lei 11.101/2005, art. 6º, § 3º; TJSP, Ap. 1000311-58.2023.8.26.0554; TJSP, 28ª Vara Cível do Foro Central da Capital, proc. 4192451-67.2026.8.26.0100 (1ª instância).",
+  "post": "https://www.instagram.com/p/DgxHyKYGuqp/"
+ },
+ {
+  "slug": "filho-fez-18-anos-posso-parar-de-pagar-a-pensao",
+  "titulo": "Filho fez 18 anos: posso parar de pagar a pensão?",
+  "area": "Família",
+  "data": "2026-12-23",
+  "resumo": "Os 18 anos não encerram a pensão automaticamente. Veja a Súmula 358 do STJ, quando ela continua e como pedir a exoneração.",
+  "corpo": [
+   "Não por conta própria. A maioridade não encerra a pensão alimentícia automaticamente.",
+   "## É preciso decisão judicial",
+   "Pela Súmula 358 do STJ, o cancelamento da pensão do filho que atingiu a maioridade depende de decisão judicial, e o filho tem o direito de se manifestar no processo.",
+   "Depois dos 18, a pensão passa a depender da necessidade de quem recebe e da possibilidade de quem paga (Código Civil, art. 1.694). Estudo em curso, como ensino médio, faculdade ou curso técnico, costuma pesar.",
+   "## O que a Justiça decidiu",
+   "Em outubro de 2025, o STJ manteve a pensão de uma filha de 22 anos, na faculdade e sem emprego. Depois dos 18, quem estuda pode mostrar que ainda precisa.",
+   "Atenção: em fevereiro de 2025, o TJSP manteve o fim da pensão de uma filha maior que disse fazer faculdade, mas não provou matrícula, mensalidades nem frequência, e estava apta ao trabalho.",
+   "## E se eu parar sem decisão?",
+   "O valor continua devido e pode ser cobrado na Justiça. Quem quer encerrar pede a exoneração. Se a situação financeira mudou, cabe pedir a revisão (Código Civil, art. 1.699)."
+  ],
+  "fonte": "Código Civil, arts. 1.694, 1.695 e 1.699; Súmula 358 do STJ; STJ, AgInt no AREsp 2.924.747/SC; TJSP, Ap. 1000440-35.2024.8.26.0067.",
+  "post": "https://www.instagram.com/p/Dg2aiOpiZBe/"
+ },
+ {
   "slug": "comprei-numa-loja-do-instagram-e-nao-recebi",
   "titulo": "Comprei numa loja do Instagram e não recebi: o que fazer?",
   "area": "Consumidor",
@@ -14,7 +319,7 @@
    "O que fazer: guarde prints do anúncio, do perfil e da conversa e o comprovante do pagamento; denuncie o anúncio na própria rede; registre a reclamação no Procon ou no consumidor.gov.br. Antes de comprar, perfil recém-criado, preço muito abaixo e pagamento só por Pix pedem cuidado."
   ],
   "fonte": "CDC, arts. 14, § 3º, II, e 35; STF, Tema 987 (RE 1.037.396); TJSP, RI 1000265-93.2025.8.26.0297; TJSP, Ap 1002852-69.2025.8.26.0077.",
-  "post": ""
+  "post": "https://www.instagram.com/p/DgNEqCJFLZk/"
  },
  {
   "slug": "pensao-alimenticia-e-descontada-do-13-salario",
@@ -31,7 +336,7 @@
    "As datas do 13º: 1ª parcela até 30/11 e 2ª até 20/12 (Lei 4.749/1965)."
   ],
   "fonte": "STJ, Tema 192; STJ, REsp 2.253.243; TJMG, AI 4945330-16.2025; TJMG, AI 2086044-43.2026; Código Civil, art. 1.699; Lei 4.749/1965.",
-  "post": ""
+  "post": "https://www.instagram.com/p/DgkY-LVETZW/"
  },
  {
   "slug": "dois-municipios-cobram-iptu-do-mesmo-imovel",
@@ -48,7 +353,7 @@
    "O que guardar: os dois carnês e as notificações; a matrícula e a escritura do imóvel; os comprovantes do que já foi pago; o valor exato exigido por cada município. Os carnês de 2027 chegam no início do ano."
   ],
   "fonte": "CTN, arts. 151, II, e 164, III e § 2º; CPC, arts. 547 e 548, III; TJSP, AI 2155150-32.2026.8.26.0000; TJSP, AI 2242676-08.2024.8.26.0000.",
-  "post": ""
+  "post": "https://www.instagram.com/p/DgSXeh5mS-2/"
  },
  {
   "slug": "cliente-nao-pagou-o-boleto-protesto-de-duplicata",
@@ -65,7 +370,7 @@
    "O que guardar: nota fiscal; comprovante de entrega assinado ou eletrônico; pedido ou contrato; a data de cada vencimento."
   ],
   "fonte": "Lei 5.474/1968, arts. 13, 15, II, e 18, I; Lei 9.492/1997, arts. 1º e 12; CPC, art. 700; TJSP, AgInt 2171158-84.2026.8.26.0000.",
-  "post": ""
+  "post": "https://www.instagram.com/p/DgaPBuSCjZE/"
  },
  {
   "slug": "advocacia-para-pequenas-empresas-em-aruja",
@@ -80,6 +385,6 @@
    "Também Direito do Consumidor, Cível e Família, com atendimento em Arujá/SP e on-line.",
    "Na série \"Empresa em dia\", os posts explicam em tese temas do dia a dia de quem empreende, com o que a Justiça decidiu."
   ],
-  "post": ""
+  "post": "https://www.instagram.com/p/DgfGOJzgVXP/"
  }
 ]

@@ -300,6 +300,10 @@
   try {
     var home = document.querySelector('[data-artigos]'), pg = document.querySelector('[data-artigos-page]');
     if ((!home && !pg) || !window.fetch) return;
+    // a lista já vem pronta no HTML (ferramentas/gerar_artigos.py); endereço antigo ?a=slug vai para a página do artigo
+    var antigo = pg && (location.search.match(/[?&]a=([a-z0-9-]+)/) || [])[1];
+    if (antigo) { location.replace(antigo); return; }
+    if ((home || pg).querySelector('.art-c')) return;
     var el = function (t, c, x) { var e = document.createElement(t); if (c) e.className = c; if (x) e.textContent = x; return e; };
     var card = function (a) {
       var c = el('a', 'art-c'); c.href = encodeURIComponent(a.slug);
