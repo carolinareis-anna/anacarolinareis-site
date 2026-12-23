@@ -29,8 +29,9 @@ def topo(trilha, titulo, apoio="", texto="", indice=(), h1_attr="", lead_attr=""
 
 
 I = ("Início", "./")
-FAM = ("Direito de Família", "./#areas")
-CIV = ("Direito Civil", "./#areas")
+FAM = ("Direito de Família", "direito-de-familia-aruja")
+CIV = ("Direito Civil", "direito-civil-aruja")
+ARE = ("Áreas de atuação", "./#areas")
 PAGINAS = {
     "divorcio-e-inventario-aruja": dict(
         trilha=[I, FAM], titulo='Divórcio e inventário <span class="hl">em Arujá</span>',
@@ -62,9 +63,17 @@ PAGINAS = {
         apoio="Quem causou o acidente. O difícil costuma ser provar.",
         texto="Conhecer as regras de circulação ajuda a saber o que reunir logo depois da batida."),
     "para-empresas": dict(
-        trilha=[I, ("Áreas de atuação", "./#areas")], titulo='Direito para <span class="hl">empresas</span> em Arujá',
-        apoio="Prefeitura, imóveis, cobrança e contratos.",
-        texto="Informações para quem empreende em Arujá e no Alto Tietê."),
+        trilha=[I, ARE], titulo='Direito Empresarial <span class="hl">em Arujá</span>',
+        apoio="Prefeitura, contratos, imóveis, sócios e funcionários.",
+        texto="As situações mais comuns na rotina de quem tem empresa em Arujá e no Alto Tietê, com a lei de cada uma."),
+    "direito-civil-aruja": dict(
+        trilha=[I, ARE], titulo='Direito Civil <span class="hl">em Arujá</span>',
+        apoio="Prejuízos, contratos e problemas entre vizinhos.",
+        texto="As regras para quando alguém causa um dano, não cumpre o combinado ou não paga o que deve."),
+    "direito-de-familia-aruja": dict(
+        trilha=[I, ARE], titulo='Direito de Família <span class="hl">em Arujá</span>',
+        apoio="Pensão, guarda, divórcio e inventário.",
+        texto="Um resumo de cada assunto, com a lei e o caminho para saber mais."),
     "artigos": dict(
         trilha=[I, ("Artigos", None)], titulo="Artigos", h1_attr=" data-art-h1", lead_attr=" data-art-lead",
         texto="Textos informativos sobre os temas publicados nas redes do escritório.", classe="tp-art"),
@@ -81,13 +90,6 @@ def refazer():
         m = re.search(r'<section class="t-hero.*?</section>', s, re.S)
         velho = m.group(0)
         ix = re.findall(r'<a href="#([^"]+)">([^<]+)</a>', velho)
-        if slug == "para-empresas" and not ix:
-            ix = [("prefeitura", "Prefeitura e tributos"), ("obras", "Obras e licenças"), ("imoveis", "Imóveis e locação"),
-                  ("cobranca", "Cobrança e contratos"), ("atendimento", "Atendimento")]
-            for a, h in [("prefeitura", "Prefeitura e tributos municipais"), ("obras", "Obras, licenças e meio ambiente"),
-                         ("imoveis", "Imóveis e locação comercial"), ("cobranca", "Cobrança e contratos"),
-                         ("atendimento", "Como é o atendimento")]:
-                s = s.replace(f"<h2>{h}", f'<h2 id="{a}">{h}', 1)
         s = s.replace(velho, topo(indice=[(a, html.unescape(r)) for a, r in ix], **d), 1)
         arq.write_text(s, encoding="utf-8")
 

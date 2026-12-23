@@ -28,6 +28,8 @@ MARCA = "<!-- gerado por ferramentas/gerar_artigos.py -->"
 PAGINAS = [
     ("", ""),
     ("para-empresas", "2026-12-23"),
+    ("direito-civil-aruja", "2026-12-23"),
+    ("direito-de-familia-aruja", "2026-12-23"),
     ("direito-imobiliario-aruja", "2026-12-23"),
     ("divorcio-e-inventario-aruja", "2026-12-23"),
     ("direito-do-consumidor", "2026-12-23"),
@@ -42,14 +44,17 @@ PAGINAS = [
 AREAS = {
     "Consumidor": ("direito-do-consumidor", "Direito do Consumidor em Arujá"),
     "Família": ("pensao-alimenticia-aruja", "Pensão alimentícia em Arujá"),
+    "Cível": ("direito-civil-aruja", "Direito Civil em Arujá"),
     "Imobiliário": ("direito-imobiliario-aruja", "Direito Imobiliário em Arujá"),
-    "Tributário": ("para-empresas", "Direito para empresas em Arujá"),
-    "Empresarial": ("para-empresas", "Direito para empresas em Arujá"),
-    "Trabalhista": ("para-empresas", "Direito para empresas em Arujá"),
-    "Para empresas": ("para-empresas", "Direito para empresas em Arujá"),
+    "Tributário": ("para-empresas", "Direito Empresarial em Arujá"),
+    "Empresarial": ("para-empresas", "Direito Empresarial em Arujá"),
+    "Trabalhista": ("para-empresas", "Direito Empresarial em Arujá"),
+    "Para empresas": ("para-empresas", "Direito Empresarial em Arujá"),
 }
 # Página de área -> áreas dos artigos que ela lista.
 TEMAS = {
+    "direito-civil-aruja": ["Cível"],
+    "direito-de-familia-aruja": ["Família"],
     "para-empresas": ["Tributário", "Empresarial", "Trabalhista", "Imobiliário", "Para empresas"],
     "direito-imobiliario-aruja": ["Imobiliário", "Tributário"],
     "direito-do-consumidor": ["Consumidor"],
@@ -223,9 +228,13 @@ def main():
         do_tema = [a for a in gerados if a.get("area") in areas or a.get("pagina") == pg]
         bloco = ""
         if do_tema:
+            mais = len(do_tema) > 9
+            do_tema = do_tema[:9]
             bloco = ('<section class="sec sec-alt"><div class="wrap"><div class="sec-h"><span class="eyebrow">Artigos</span>'
                      '<h2>Artigos sobre este tema.</h2></div><div class="art-g">'
-                     + "".join(cartao(a) for a in do_tema) + "</div></div></section>")
+                     + "".join(cartao(a) for a in do_tema) + "</div>"
+                     + ('<p class="art-all"><a class="btn btn-g" href="artigos">Ver todos os artigos</a></p>' if mais else "")
+                     + "</div></section>")
         gravar(pg + ".html", entre(ler(pg + ".html"), "artigos-do-tema", bloco))
     recente = max([a.get("atualizado") or a.get("data") or "" for a in gerados] or [""]) or date.today().isoformat()
     linhas = ['<?xml version="1.0" encoding="UTF-8"?>',
