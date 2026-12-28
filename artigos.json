@@ -1,5 +1,31 @@
 [
  {
+  "slug": "negociar-divida-ativa-da-uniao-2027-prazo",
+  "titulo": "Negociar dívida ativa da União: prazo até 29/01/2027",
+  "area": "Tributário",
+  "data": "2026-12-28",
+  "resumo": "Empresas podem negociar dívida ativa da União e do FGTS até 29/01/2027. Veja quem pode, o limite do desconto e o risco de perder o acordo.",
+  "corpo": [
+   "A empresa com dívida ativa da União pode aderir à negociação da PGFN até as 19h de 29 de janeiro de 2027, pelo portal Regularize. O prazo vale para tributos (Edital 6/2026, prorrogado pelo Edital 10/2026) e para o FGTS (Edital 12/2026).",
+   "## Quem pode negociar",
+   "O valor total da dívida deve ser de até R$ 45 milhões. Nos tributos, entram as dívidas inscritas até 3 de julho de 2026. No FGTS, em regra, as inscritas até 17 de julho de 2026.",
+   "A negociação deve incluir todas as dívidas que se encaixam no edital e que não estejam garantidas, parceladas ou suspensas por decisão judicial.",
+   "## O desconto depende da classificação",
+   "Na negociação por capacidade de pagamento, o sistema da PGFN classifica cada empresa em A, B, C ou D. Quem é A ou B tem entrada facilitada, sem desconto. Quem é C ou D também tem desconto em juros, multas e encargo legal. A empresa que discorda da classificação pode pedir revisão.",
+   "Pela lei, o desconto não passa de 65% do total da dívida, ou de 70% para pessoa física, microempresa e empresa de pequeno porte. O valor principal não pode ser reduzido (Lei 13.988/2020, art. 11, §§ 2º e 3º). No FGTS, a parte que pertence ao trabalhador não tem desconto.",
+   "## Aderir é confessar a dívida",
+   "A adesão é confissão irrevogável das dívidas incluídas. A empresa também desiste dos recursos e das ações em que discute esses valores (Lei 13.988/2020, art. 3º, IV e V, e § 1º). Se há ação na Justiça, a PGFN exige a cópia do pedido de desistência.",
+   "## O que derruba o acordo",
+   "A primeira parcela deve ser paga até o último dia útil do mês da adesão. Quem aderir em janeiro de 2027 tem até o dia 29. Sem esse pagamento, o acordo não é aceito.",
+   "Depois, a falta de 3 parcelas, seguidas ou não, é causa de rescisão. A empresa é avisada pelo Regularize e tem 30 dias para regularizar ou contestar. Rescindido o acordo, os descontos se perdem, e a cobrança volta com o abatimento do que já foi pago.",
+   "## O que a Justiça decidiu",
+   "Quem perde o acordo fica 2 anos sem poder fazer outro, mesmo para dívidas diferentes (Lei 13.988/2020, art. 4º, § 4º). Em novembro de 2026, o TRF-3 manteve essa regra contra uma empresa que queria aderir a um novo edital. O prazo conta da rescisão formal, e não da primeira parcela atrasada.",
+   "## O que conferir antes",
+   "a classificação da empresa no Regularize; o valor da entrada e das parcelas, no simulador; as ações e os recursos sobre a mesma dívida; se o caixa suporta o acordo até o fim."
+  ],
+  "fonte": "Lei 13.988/2020, arts. 3º, 4º e 11; PGFN, Editais PGDAU 6, 10 e 12/2026; TRF-3, Apelação 5011556-33.2025.4.03.6105."
+ },
+ {
   "slug": "pis-e-cofins-acabam-em-2027-cbs-comeca-em-marco",
   "titulo": "PIS e Cofins acabam em 2027. Quando começa a CBS?",
   "area": "Tributário",
