@@ -1,5 +1,34 @@
 [
  {
+  "slug": "show-cancelado-reembolso-taxa-de-conveniencia",
+  "titulo": "Show cancelado: reembolso inclui a taxa de conveniência?",
+  "area": "Consumidor",
+  "data": "2026-12-28",
+  "resumo": "Show cancelado ou adiado dá direito à devolução de tudo, inclusive as taxas. Veja as três opções do consumidor e quando a regra não vale.",
+  "corpo": [
+   "Sim. Quando o show é cancelado, adiado ou muda de forma relevante, o consumidor tem direito à devolução integral do que pagou, inclusive as taxas cobradas sobre o ingresso. É o que diz o Decreto 13.108/2026, art. 20, em vigor desde 1º de setembro de 2026.",
+   "## Quem escolhe é o consumidor",
+   "Há três caminhos: usar o ingresso na nova data, receber um crédito para usar depois ou receber o dinheiro de volta (art. 22). A empresa deve oferecer um canal claro para essa escolha. O reembolso é feito, de preferência, pelo mesmo meio de pagamento da compra.",
+   "Também é proibido cobrar multa ou ficar com parte do valor quando o consumidor não teve culpa (art. 21).",
+   "## A taxa de conveniência é proibida?",
+   "Não. A taxa pode existir, desde que corresponda a um serviço realmente prestado e apareça de forma clara desde o início da compra. São abusivas a taxa em duplicidade e a taxa sem serviço (arts. 6º e 7º).",
+   "## O que a Justiça decidiu",
+   "Em agosto de 2026, o Juizado Especial de Mirassol (SP) julgou o caso de um show adiado no próprio dia, poucas horas antes do horário marcado. O consumidor já tinha viajado. A sentença mandou devolver os ingressos e pagar a hospedagem, o aluguel do carro e o combustível, que ele comprovou, além de R$ 2.000 por dano moral. O pedido de devolução em dobro foi negado. É uma decisão de primeira instância, da qual cabia recurso.",
+   "## Quando a regra é outra",
+   "O decreto não vale para eventos esportivos, que têm lei própria (art. 1º, § 2º).",
+   "Os shows cancelados na pandemia também seguiram regras especiais. Em julho de 2026, o TJSP aplicou a Lei 14.046/2020 a um show de 2020: aceitou o crédito no lugar do dinheiro e o desconto da taxa.",
+   "Se foi o consumidor que desistiu, sem mudança no evento, vale o direito de arrependimento: 7 dias, para compras feitas pela internet ou por telefone (CDC, art. 49).",
+   "## O que guardar",
+   "o comprovante da compra, com o valor do ingresso e das taxas;",
+   "o aviso do cancelamento ou do adiamento, com data e hora;",
+   "os recibos de transporte e hospedagem;",
+   "o protocolo do pedido de reembolso."
+  ],
+  "fonte": "Decreto 13.108/2026, arts. 1º, 6º, 7º, 16 e 20 a 22; CDC, art. 49; Juizado Especial Cível de Mirassol, processo 4001400-03.2025.8.26.0358 (21/08/2026); TJSP, Apelação 1168098-82.2024.8.26.0100 (14/07/2026).",
+  "post": "",
+  "video": ""
+ },
+ {
   "slug": "refis-aruja-2026-prazo-desconto",
   "titulo": "Refis Arujá 2026: prazo, descontos e cuidados",
   "area": "Tributário",
